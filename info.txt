@@ -1,1 +1,2 @@
-this is my practice portfolio for the React.
+this is my practice portfolio for the React. 
+this file is for the information regarding how to create and build React Apps.
